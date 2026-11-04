@@ -1125,8 +1125,9 @@
    card away and brings the next one forward. --p runs 0 → 1 along the track,
    --out is how far a card has left and --deep how far down the pile it sits. */
 @media (min-width: 992px) {
+  /* 75vh of scrolling per card. */
   .page[data-motion="on"] .workTrack {
-    height: 300vh;
+    height: calc((var(--last) + 1) * 75vh);
   }
 
   .page[data-motion="on"] .workStack {

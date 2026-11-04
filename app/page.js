@@ -4,6 +4,7 @@ import {
   AboutPattern,
   ArrowRight,
   ArrowUpRight,
+  Behance,
   Chevron,
   Dribbble,
   LinkedIn,
@@ -21,7 +22,13 @@ import styles from "./page.module.css";
 
 const email = "hasanulhaque100@gmail.com";
 
+const phone = { label: "+880 1832-937791", href: "tel:+8801832937791" };
+
+const address = "Mirpur-2, Dhaka, Bangladesh";
+
 const cv = "/Hasanul_Haque_Topu_CV.pdf";
+
+const behance = "https://www.behance.net/HasanulHaqueTopu";
 
 const dribbble = "https://dribbble.com/hasanul-haque-topu";
 
@@ -44,6 +51,7 @@ const pageLinks = [
 ];
 
 const socials = [
+  { label: "Behance", href: behance, Icon: Behance },
   { label: "Dribbble", href: dribbble, Icon: Dribbble },
   { label: "LinkedIn", href: "https://linkedin.com/in/topu-614a01380", Icon: LinkedIn },
 ];
@@ -63,7 +71,7 @@ const timeline = [
     tag: "SRCDRIVE",
     color: "#ffcb68",
     art: "sun",
-    text: "Product Designer at SrcDrive since Apr 2026, part-time: the Sohojogi teacher, student and parent apps, an executive app for a garments ERP and early concepts for a garments PLM system.",
+    text: "Product Designer at SrcDrive since Apr 2026, part-time: the Sohojogi teacher, student and parent apps and now its web apps, an executive app for a garments ERP and early concepts for a garments PLM system.",
   },
   {
     year: "2025",
@@ -114,7 +122,7 @@ const steps = [
 const works = [
   {
     title: "SOHOJOGI SCHOOL MANAGEMENT APPS",
-    text: "Teacher, student and parent mobile apps for a school management platform used by schools, colleges and madrasas in Bangladesh.",
+    text: "Teacher, student and parent mobile apps for a school management platform used by schools, colleges and madrasas in Bangladesh, covering attendance, exams and results, bKash and Nagad fee payment, OCR student registration and bilingual print templates with QR verification.",
     cta: "Visit Site",
     href: "https://sohojogi.srcdrive.com/bn",
     art: "tasks",
@@ -123,8 +131,8 @@ const works = [
   {
     title: "EASYCOMMERCE DASHBOARD & REPORTS",
     text: "A redesigned v1.20 dashboard for a B2B eCommerce plugin, and a v1.30 reports module with interactive charts, geo-mapping and order insights.",
-    cta: "Visit Site",
-    href: "https://easycommerce.dev/",
+    cta: "View Design",
+    href: "https://www.figma.com/design/EmaQHSjiWpIlKBQNUP39SN/EasyCommerce-MY?node-id=0-1&t=PjVLHSetBrGXEKQe-1",
     art: "shop",
     colors: ["#ff8f64", "#ff7a45"],
   },
@@ -144,6 +152,14 @@ const works = [
     art: "kit",
     colors: ["#b7c670", "#9fad4c"],
   },
+  {
+    title: "CODESIGNER STORE BUILDER",
+    text: "A cleaner UI and streamlined store-builder workflows for CoDesigner (formerly Woolementor), a WooCommerce + Elementor plugin for online store owners.",
+    cta: "Visit Site",
+    href: "https://codesigner.dev/",
+    art: "builder",
+    colors: ["#86bcff", "#5c9cf2"],
+  },
 ];
 
 const tickerWords = ["TOOLKIT", "DESIGNED IN FIGMA", "DEV-READY HANDOFF"];
@@ -162,7 +178,7 @@ const services = [
   {
     title: "PRODUCT DESIGN",
     text: "Mobile apps designed end to end, from the first user flows to dev-ready Figma files.",
-    tags: ["Mobile Apps", "User Flows", "Wireframes", "Prototyping", "Dev Handoff"],
+    tags: ["Mobile Apps", "User Flows", "Wireframes", "Prototyping", "Bangla/English UI", "Dev Handoff"],
     art: "flower",
   },
   {
@@ -348,8 +364,8 @@ export default function Home() {
               <span>PRODUCT &amp;</span> <span>UI/UX DESIGNER</span>
             </h2>
             <p className={styles.heroInfo}>
-              I design mobile apps end to end and shape the UI/UX of complex web apps — turning
-              dense workflows into clear, consistent interfaces.
+              1+ year designing B2B SaaS, EdTech, ERP and eCommerce products — mobile apps end to
+              end, plus the UX of admin consoles and analytics dashboards.
             </p>
           </div>
           <div className={styles.heroProof}>
@@ -707,9 +723,12 @@ export default function Home() {
             <div className={styles.footerCols}>
               <div className={styles.footerCol}>
                 <p className={styles.footerHeading}>Contact</p>
-                <p className={styles.footerAddress}>Dhaka, Bangladesh</p>
+                <p className={styles.footerAddress}>{address}</p>
                 <a href={`mailto:${email}`} className={styles.underline}>
                   {email}
+                </a>
+                <a href={phone.href} className={styles.underline}>
+                  {phone.label}
                 </a>
               </div>
               <div className={styles.footerCol}>

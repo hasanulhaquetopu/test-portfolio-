@@ -19,6 +19,17 @@ function Icon({ size = 24, children, ...props }) {
   );
 }
 
+export function Behance(props) {
+  return (
+    <Icon {...props}>
+      <path d="M3 7h4.5a2.5 2.5 0 0 1 0 5H3V7Z" />
+      <path d="M3 12h5a2.5 2.5 0 0 1 0 5H3v-5Z" />
+      <path d="M14.25 14h6.5a3.25 3.25 0 1 0-.9 2.3" />
+      <path d="M15 8.5h5" />
+    </Icon>
+  );
+}
+
 export function Dribbble(props) {
   return (
     <Icon {...props}>
@@ -376,7 +387,64 @@ function KitArt() {
   );
 }
 
-const workArts = { tasks: TasksArt, shop: ShopArt, erp: ErpArt, kit: KitArt };
+// A page builder: a widget panel on the left, a product block on the canvas
+// and a widget being dropped into place.
+function BuilderArt() {
+  const tiles = [0, 1, 2].flatMap((row) => [0, 1].map((col) => ({ row, col })));
+  return (
+    <>
+      <rect x="38" y="84" width="224" height="212" rx="18" fill="#fff" />
+      <g fill="#121212">
+        <circle cx="56" cy="101" r="3.5" fillOpacity=".18" />
+        <circle cx="68" cy="101" r="3.5" fillOpacity=".18" />
+        <circle cx="80" cy="101" r="3.5" fillOpacity=".18" />
+        <rect x="96" y="95" width="110" height="12" rx="6" fillOpacity=".07" />
+        <rect x="38" y="116" width="224" height="1" fillOpacity=".08" />
+        <rect x="108" y="117" width="1" height="179" fillOpacity=".08" />
+        {tiles.map(({ row, col }) => (
+          <rect
+            key={`${row}-${col}`}
+            x={50 + col * 28}
+            y={132 + row * 28}
+            width="20"
+            height="20"
+            rx="5"
+            fillOpacity={row === 1 && col === 1 ? 0.04 : 0.12}
+          />
+        ))}
+        <rect x="50" y="222" width="48" height="6" rx="3" fillOpacity=".12" />
+        <rect x="50" y="236" width="34" height="6" rx="3" fillOpacity=".12" />
+      </g>
+      <rect x="122" y="130" width="126" height="72" rx="10" fill="#5c9cf2" fillOpacity=".16" />
+      <path d="M134 194 158 166l16 18 12-12 26 22Z" fill="#5c9cf2" fillOpacity=".55" />
+      <circle cx="230" cy="148" r="7" fill="#5c9cf2" fillOpacity=".55" />
+      <rect x="122" y="214" width="78" height="9" rx="4.5" fill="#121212" />
+      <rect x="122" y="229" width="44" height="6" rx="3" fill="#121212" fillOpacity=".25" />
+      <rect x="122" y="250" width="58" height="24" rx="12" fill="#5c9cf2" />
+      <rect
+        x="192.75"
+        y="244.75"
+        width="55.5"
+        height="35.5"
+        rx="9"
+        fill="none"
+        stroke="#5c9cf2"
+        strokeWidth="1.5"
+        strokeDasharray="4 4"
+      />
+      <rect x="208" y="252" width="20" height="20" rx="5" fill="#121212" />
+      <path
+        d="M224 262v17l4.6-4.4 3.6 7.6 3.4-1.6-3.6-7.4h6.4Z"
+        fill="#fff"
+        stroke="#121212"
+        strokeWidth="1.5"
+        strokeLinejoin="round"
+      />
+    </>
+  );
+}
+
+const workArts = { tasks: TasksArt, shop: ShopArt, erp: ErpArt, kit: KitArt, builder: BuilderArt };
 
 export function WorkArt({ kind }) {
   const Scene = workArts[kind];
