@@ -71,7 +71,7 @@ const timeline = [
     tag: "SRCDRIVE",
     color: "#ffcb68",
     art: "sun",
-    text: "Product Designer at SrcDrive since Apr 2026, part-time: the Sohojogi teacher, student and parent apps and now its web apps, an executive app for a garments ERP and early concepts for a garments PLM system.",
+    text: "Product Designer at SrcDrive since Apr 2026, part-time: designed the Sohojogi teacher and guardian apps end to end on one bilingual design system, now shaping the UX of its web apps, plus a garments ERP executive app and early PLM concepts.",
   },
   {
     year: "2025",
@@ -122,7 +122,7 @@ const steps = [
 const works = [
   {
     title: "SOHOJOGI SCHOOL MANAGEMENT APPS",
-    text: "Teacher, student and parent mobile apps for a school management platform used by schools, colleges and madrasas in Bangladesh, covering attendance, exams and results, bKash and Nagad fee payment, OCR student registration and bilingual print templates with QR verification.",
+    text: "Teacher and guardian apps for a school platform used by schools, colleges and madrasas in Bangladesh: attendance, exams and results, OCR student registration, bKash and Nagad fees, one guardian login for up to 3 children, and bilingual print templates with QR verification, all on one design system with role-based themes.",
     cta: "Visit Site",
     href: "https://sohojogi.srcdrive.com/bn",
     art: "tasks",
@@ -189,7 +189,7 @@ const services = [
   },
   {
     title: "DESIGN SYSTEMS",
-    text: "Scalable design systems in Figma, built on components and variables for a clean developer handoff.",
+    text: "Scalable design systems in Figma, built on components and variables, with role-based themes so several apps share one library and no hardcoded colours.",
     tags: ["Components", "Variables", "Auto Layout", "Figma", "Developer Handoff"],
     art: "ring",
   },
@@ -204,7 +204,7 @@ const fields = [
   { label: "DASHBOARDS", color: "#f0047f", light: true },
   { label: "DESIGN SYSTEMS", color: "#4a14e0", light: true },
   { label: "WEB APPS", color: "#ffc300" },
-  { label: "PLM", color: "#8cc63f" },
+  { label: "BILINGUAL UI", color: "#8cc63f" },
   { label: "FIGMA", color: "#121212", light: true },
 ];
 
